@@ -1,14 +1,14 @@
 {
   "scubaryan_": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "FearedBuck": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "yoxics": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
-  "all_failed_streak": 1,
-  "alert": false,
+  "all_failed_streak": 2,
+  "alert": true,
   "alert_sent": false
 }
